@@ -1,0 +1,24 @@
+kind: Invoke
+apiVersion: api.ibm.com/v1
+metadata:
+  name: invoke-pl-mj-mock-user-policy
+  namespace: pl-mj-mock-user-project
+  version: '1.0'
+  tags: []
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  endpoint:
+    http:
+      target:
+        persistentConnections: false
+        timeout: 30
+        url: >-
+          "https://6aa93a122d442cb69d498ec0.mockapi.io/api" &
+          $relativeUrl('request')
+        decompressResponse: false
+        followRedirects: false
+        chunkedUpload: false
+        urlType: jsonata
+        tlsClientProfile: tls-client-profile-catalog-default:1.0.0

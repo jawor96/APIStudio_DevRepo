@@ -1,0 +1,30 @@
+kind: Plan
+apiVersion: api.ibm.com/v1
+metadata:
+  name: pl-mj-gold-plan
+  namespace: pl-mj-mock-user-project
+  version: '1.0'
+  tags: []
+  description: 'Gold: 20 wywoBaD na minut'
+spec:
+  qos:
+    withQuota:
+      plan-limit:
+        - $ref: pl-mj-mock-user-project:Quota-v7mkst:1.0
+  extensions:
+    dp-nano-gateway:
+      apiVersion: api.ibm.com/v1
+      spec:
+        apis:
+          - $ref: pl-mj-mock-user-project:pl-mj-mock-user-api:1.0.0
+            operations:
+              - path: /users
+                method: get
+              - path: /users
+                method: post
+              - path: /users/{id}
+                method: get
+              - path: /users/{id}
+                method: put
+              - path: /users/{id}
+                method: delete
