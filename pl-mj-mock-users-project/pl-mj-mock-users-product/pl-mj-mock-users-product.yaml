@@ -1,0 +1,28 @@
+kind: Product
+apiVersion: api.ibm.com/v1
+metadata:
+  name: pl-mj-mock-users-product
+  namespace: pl-mj-mock-users-project
+  version: '1.0'
+  tags: []
+spec:
+  apis:
+    - $ref: pl-mj-mock-users-project:pl-mj-mock-users-api:1.0.0
+  plans:
+    - $ref: pl-mj-mock-users-project:pl-mj-silver-plan:1.0
+    - $ref: pl-mj-mock-users-project:pl-mj-gold-plan:1.0
+  extensions:
+    portal-config:
+      apiVersion: api.ibm.com/v1
+      spec:
+        visibility:
+          view:
+            type: public
+            orgs: []
+            enabled: true
+            tags: []
+          subscribe:
+            type: authenticated
+            orgs: []
+            enabled: true
+            tags: []

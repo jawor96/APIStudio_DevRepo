@@ -1,0 +1,18 @@
+kind: Plan
+apiVersion: api.ibm.com/v1
+metadata:
+  name: pl-mj-gold-plan
+  namespace: pl-mj-mock-users-project
+  version: '1.0'
+  tags: []
+  description: ''
+spec:
+  qos:
+    withQuota:
+      plan-limit:
+        - $ref: pl-mj-mock-users-project:Quota-gold:1.0
+  extensions:
+    dp-nano-gateway:
+      apiVersion: api.ibm.com/v1
+      spec:
+        isApprovalRequired: true
