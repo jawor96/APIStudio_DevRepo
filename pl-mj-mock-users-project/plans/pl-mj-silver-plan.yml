@@ -1,0 +1,20 @@
+kind: Plan
+apiVersion: api.ibm.com/v1
+metadata:
+  name: pl-mj-silver-plan
+  namespace: pl-mj-mock-users-project
+  version: '1.0'
+  tags: []
+  description: ''
+spec:
+  qos:
+    withQuota:
+      plan-limit:
+        - $ref: pl-mj-mock-users-project:Quota-silver:1.0
+  extensions:
+    dp-nano-gateway:
+      apiVersion: api.ibm.com/v1
+      spec:
+        apis:
+          - $ref: pl-mj-mock-users-project:pl-mj-mock-users-api:1.0.0
+            operations: []

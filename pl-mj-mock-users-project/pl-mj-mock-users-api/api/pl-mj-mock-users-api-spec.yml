@@ -1,0 +1,148 @@
+openapi: 3.0.3
+info:
+  title: MockAPI Users API
+  description: >
+    Dokumentacja OpenAPI zasobu Users udostpnianego przez instancj MockAPI.io.
+    Schemat obiektu User zostaB opracowany na podstawie rzeczywistej odpowiedzi
+    endpointu GET /users. Operacje na pojedynczym zasobie (GET po id, POST, PUT,
+    DELETE) odpowiadaj standardowemu zestawowi endpoint�w CRUD generowanemu
+    automatycznie przez MockAPI.io dla ka|dego zasobu i nie zostaBy
+    zweryfikowane bezpo[rednim wywoBaniem.
+  version: 1.0.0
+servers:
+  - url: https://6aa93a122d442cb69d498ec0.mockapi.io/api
+    description: Instancja MockAPI.io
+tags:
+  - name: Users
+    description: Operacje na zasobie u|ytkownik�w
+paths:
+  /users:
+    get:
+      tags:
+        - Users
+      summary: Pobierz list u|ytkownik�w
+      operationId: listUsers
+      responses:
+        '200':
+          description: Lista u|ytkownik�w
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/User'
+              example:
+                - id: '1'
+                  createdAt: 2026-09-14T23:22:12.935Z
+                  name: Gretchen Altenwerth II
+                - id: '2'
+                  createdAt: 2026-09-14T17:51:07.423Z
+                  name: Rudy Carter-Grant IV
+    post:
+      tags:
+        - Users
+      summary: Utw�rz nowego u|ytkownika
+      operationId: createUser
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UserInput'
+      responses:
+        '201':
+          description: U|ytkownik utworzony
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+  /users/{id}:
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: string
+        description: Identyfikator u|ytkownika
+        example: '1'
+    get:
+      tags:
+        - Users
+      summary: Pobierz pojedynczego u|ytkownika
+      operationId: getUserById
+      responses:
+        '200':
+          description: Dane u|ytkownika
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+        '404':
+          description: U|ytkownik o podanym identyfikatorze nie istnieje
+    put:
+      tags:
+        - Users
+      summary: Zaktualizuj u|ytkownika
+      operationId: updateUser
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UserInput'
+      responses:
+        '200':
+          description: Zaktualizowany u|ytkownik
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+        '404':
+          description: U|ytkownik o podanym identyfikatorze nie istnieje
+    delete:
+      tags:
+        - Users
+      summary: UsuD u|ytkownika
+      operationId: deleteUser
+      responses:
+        '200':
+          description: Potwierdzenie usunicia, zwraca usunity obiekt
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+        '404':
+          description: U|ytkownik o podanym identyfikatorze nie istnieje
+components:
+  schemas:
+    User:
+      type: object
+      description: Obiekt u|ytkownika zwracany przez API
+      properties:
+        id:
+          type: string
+          example: '1'
+          description: Unikalny identyfikator rekordu, generowany automatycznie
+        createdAt:
+          type: string
+          format: date-time
+          example: 2026-09-14T23:22:12.935Z
+          description: Znacznik czasu utworzenia rekordu w formacie ISO 8601
+        name:
+          type: string
+          example: Gretchen Altenwerth II
+          description: Imi i nazwisko u|ytkownika
+      required:
+        - id
+        - createdAt
+        - name
+    UserInput:
+      type: object
+      description: >
+        Pola przyjmowane przy tworzeniu lub aktualizacji rekordu. Pola id oraz
+        createdAt s przydzielane automatycznie przez serwer i nie powinny by
+        przesyBane w |daniu.
+      properties:
+        name:
+          type: string
+          example: Jan Kowalski
