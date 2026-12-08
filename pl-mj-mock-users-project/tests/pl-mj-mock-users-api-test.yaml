@@ -1,0 +1,45 @@
+kind: test
+apiVersion: api.ibm.com/v1
+metadata:
+  name: pl-mj-mock-users-api-test
+  namespace: pl-mj-mock-users-project
+  version: "1.0"
+  tags: []
+spec:
+  api:
+    $endpoint: https://gateway.example.com/pl-mj-mock-users-api
+  request:
+    - method: GET
+      resource: /users
+      headers:
+        - key: accept
+          value: application/json
+        - key: X-IBM-Client-Id
+          value: ${client_id}
+        - key: X-IBM-Client-Secret
+          value: ${client_secret}
+      parameters: []
+      assertions:
+        - $ref: pl-mj-mock-users-project:200-users-list:1.0
+    - method: POST
+      resource: /users
+      headers:
+        - key: accept
+          value: application/json
+        - key: content-type
+          value: application/json
+        - key: X-IBM-Client-Id
+          value: ${client_id}
+        - key: X-IBM-Client-Secret
+          value: ${client_secret}
+      payload:
+        raw:
+          json: |-
+            {
+              "name": "Jan Kowalski"
+            }
+      parameters: []
+      assertions:
+        - $ref: pl-mj-mock-users-project:201-user-created:1.0
+  environment:
+    $ref: pl-mj-mock-users-project:pl-mj-mock-users-api-test-environment:1.0
