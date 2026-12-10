@@ -1,0 +1,15 @@
+kind: environment
+apiVersion: api.ibm.com/v1
+metadata:
+  name: pl-mj-mock-users-api-1-test-environment
+  namespace: pl-mj-mock-users-project-1
+  version: "1.0"
+  tags: []
+spec:
+  variables:
+    - key: client_id
+      isSecret: true
+      value: ""
+    - key: client_secret
+      isSecret: true
+      value: ""
