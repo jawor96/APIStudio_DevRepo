@@ -1,0 +1,19 @@
+kind: Telemetry
+apiVersion: api.ibm.com/v1
+metadata:
+  name: telemetry-pl-mj-mock-users-policy-1
+  namespace: pl-mj-mock-users-project-1
+  version: '1.0'
+  tags: []
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  verbosity:
+    - level: detailed
+      onSuccessTrimTo: detailed
+      operations:
+        - method: GET
+        - method: POST
+        - method: PUT
+        - method: DELETE
