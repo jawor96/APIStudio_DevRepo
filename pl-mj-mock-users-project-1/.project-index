@@ -155,13 +155,13 @@
       "filePath": "pl-mj-mock-users-project-1/pl-mj-mock-users-api-1/policies/invoke-pl-mj-mock-users-policy-1.yml",
       "docIndex": 0,
       "assetType": "resource",
-      "lastIndexed": 1796905319673,
+      "lastIndexed": 1796905882568,
       "schemaVersion": 1,
       "kind": "Invoke",
       "name": "invoke-pl-mj-mock-users-policy-1",
       "namespace": "pl-mj-mock-users-project-1",
       "version": "1.0",
-      "contentHash": "5dc81e4965243d0f"
+      "contentHash": "879a807ddb64153b"
     }
   ],
   "edges": [
@@ -199,7 +199,7 @@
       "targetRefKind": "resource",
       "isValid": true,
       "createdAt": 1796905321129,
-      "lastValidated": 1796905321129
+      "lastValidated": 1796905882571
     },
     {
       "id": "84cbb8c5-f240-4371-8681-2c4e7269ad1d",
