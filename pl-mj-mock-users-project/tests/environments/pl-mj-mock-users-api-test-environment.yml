@@ -9,7 +9,7 @@ spec:
   variables:
     - key: client_id
       isSecret: true
-      value: ""
+      value: $(client_id)
     - key: client_secret
       isSecret: true
-      value: ""
+      value: $(client_secret)

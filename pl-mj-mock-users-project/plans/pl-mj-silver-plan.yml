@@ -17,4 +17,14 @@ spec:
       spec:
         apis:
           - $ref: pl-mj-mock-users-project:pl-mj-mock-users-api:1.0.0
-            operations: []
+            operations:
+              - path: /users
+                method: get
+              - path: /users
+                method: post
+              - path: /users/{id}
+                method: get
+              - path: /users/{id}
+                method: put
+              - path: /users/{id}
+                method: delete

@@ -62,13 +62,13 @@
       "filePath": "pl-mj-mock-users-project/plans/pl-mj-silver-plan.yml",
       "docIndex": 0,
       "assetType": "resource",
-      "lastIndexed": 1796724773182,
+      "lastIndexed": 1796725729665,
       "schemaVersion": 1,
       "kind": "Plan",
       "name": "pl-mj-silver-plan",
       "namespace": "pl-mj-mock-users-project",
       "version": "1.0",
-      "contentHash": "9241fd1299d1cedf"
+      "contentHash": "7c2e77345af610ab"
     },
     {
       "id": "35a83d8e-58af-494e-852d-0f0b223dadc6:0",
@@ -122,18 +122,55 @@
       "schemaVersion": 1
     },
     {
+      "id": "67cbfa09-e58f-4328-8205-5caf10a4bde2:0",
+      "projectId": "7GmqsfYt",
+      "filePath": "pl-mj-mock-users-project/tests/assertions/200-users-list.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796728985282,
+      "schemaVersion": 1,
+      "kind": "assertion",
+      "name": "200-users-list",
+      "namespace": "pl-mj-mock-users-project",
+      "version": "1.0",
+      "contentHash": "46b8aeb845952055"
+    },
+    {
+      "id": "8673d40a-565d-4800-9510-8a7f6ec24301:0",
+      "projectId": "7GmqsfYt",
+      "filePath": "pl-mj-mock-users-project/tests/pl-mj-mock-users-api-test.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796728927554,
+      "schemaVersion": 1,
+      "kind": "test",
+      "name": "pl-mj-mock-users-api-test",
+      "namespace": "pl-mj-mock-users-project",
+      "version": "1.0",
+      "contentHash": "844b3493890f7a40"
+    },
+    {
       "id": "8ab08857-bc6b-43b1-8c17-efd096a48acb:0",
       "projectId": "7GmqsfYt",
       "filePath": "pl-mj-mock-users-project/plans/pl-mj-gold-plan.yml",
       "docIndex": 0,
       "assetType": "resource",
-      "lastIndexed": 1796724826876,
+      "lastIndexed": 1796725765513,
       "schemaVersion": 1,
       "kind": "Plan",
       "name": "pl-mj-gold-plan",
       "namespace": "pl-mj-mock-users-project",
       "version": "1.0",
-      "contentHash": "ac1cd00ea8a33a92"
+      "contentHash": "d914a5ecab4adb78"
+    },
+    {
+      "id": "a180f5f9-3b7e-4e59-bf8e-509019bffe27:0",
+      "projectId": "7GmqsfYt",
+      "filePath": "pl-mj-mock-users-project/.project-index",
+      "docIndex": 0,
+      "assetType": "support",
+      "lastIndexed": 1796725378408,
+      "schemaVersion": 1
     },
     {
       "id": "b7a6c24c-c73f-4a9c-8ca7-a87011468375:0",
@@ -148,6 +185,34 @@
       "namespace": "pl-mj-mock-users-project",
       "version": "1.0",
       "contentHash": "feba23d80add8e7a"
+    },
+    {
+      "id": "bc3d12cc-5aa9-4f41-ad04-a196f757ff72:0",
+      "projectId": "7GmqsfYt",
+      "filePath": "pl-mj-mock-users-project/tests/environments/pl-mj-mock-users-api-test-environment.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796728890556,
+      "schemaVersion": 1,
+      "kind": "environment",
+      "name": "pl-mj-mock-users-api-test-environment",
+      "namespace": "pl-mj-mock-users-project",
+      "version": "1.0",
+      "contentHash": "8cc120d6322016f3"
+    },
+    {
+      "id": "d20a5c65-d795-45b2-a7bd-28dcf6c1a996:0",
+      "projectId": "7GmqsfYt",
+      "filePath": "pl-mj-mock-users-project/tests/assertions/201-user-created.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796728853057,
+      "schemaVersion": 1,
+      "kind": "assertion",
+      "name": "201-user-created",
+      "namespace": "pl-mj-mock-users-project",
+      "version": "1.0",
+      "contentHash": "826eee5c54f4a0ba"
     },
     {
       "id": "dddc7db2-902f-4427-bc52-7079f14716d9:0",
@@ -204,6 +269,18 @@
       "isValid": true,
       "createdAt": 1796724865346,
       "lastValidated": 1796724865346
+    },
+    {
+      "id": "062f1e6d-d90c-47ea-afc9-1944d499a4d4",
+      "projectId": "7GmqsfYt",
+      "sourceNodeId": "8673d40a-565d-4800-9510-8a7f6ec24301:0",
+      "targetNodeId": "67cbfa09-e58f-4328-8205-5caf10a4bde2:0",
+      "targetRefType": "same-project",
+      "targetRefString": "pl-mj-mock-users-project:200-users-list:1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796728853447,
+      "lastValidated": 1796728985287
     },
     {
       "id": "2026deb6-f265-4e27-bd2d-10dcfcc2e3f7",
@@ -275,7 +352,7 @@
       "targetRefKind": "resource",
       "isValid": true,
       "createdAt": 1796724880927,
-      "lastValidated": 1796724880927
+      "lastValidated": 1796725765516
     },
     {
       "id": "6030e164-2f37-4f78-8dac-7a77473a2417",
@@ -299,7 +376,7 @@
       "targetRefKind": "resource",
       "isValid": true,
       "createdAt": 1796724880927,
-      "lastValidated": 1796724880927
+      "lastValidated": 1796725729668
     },
     {
       "id": "75001068-3586-4d3d-b805-0ff4c1f88b4b",
@@ -350,6 +427,18 @@
       "lastValidated": 1796724663381
     },
     {
+      "id": "c87613b9-d8e0-40a5-9372-c0df1d8d9b3c",
+      "projectId": "7GmqsfYt",
+      "sourceNodeId": "8673d40a-565d-4800-9510-8a7f6ec24301:0",
+      "targetNodeId": "d20a5c65-d795-45b2-a7bd-28dcf6c1a996:0",
+      "targetRefType": "same-project",
+      "targetRefString": "pl-mj-mock-users-project:201-user-created:1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796728853447,
+      "lastValidated": 1796728853447
+    },
+    {
       "id": "e9bba712-fd2c-4963-9d92-b8196571b374",
       "projectId": "7GmqsfYt",
       "sourceNodeId": "3acdd017-314a-4887-bdcc-b3f29013964c:0",
@@ -360,6 +449,18 @@
       "isValid": true,
       "createdAt": 1796724642333,
       "lastValidated": 1796724648959
+    },
+    {
+      "id": "fb0ff2dc-cf48-46d5-ba1e-6a015e6b5fc4",
+      "projectId": "7GmqsfYt",
+      "sourceNodeId": "8673d40a-565d-4800-9510-8a7f6ec24301:0",
+      "targetNodeId": "bc3d12cc-5aa9-4f41-ad04-a196f757ff72:0",
+      "targetRefType": "same-project",
+      "targetRefString": "pl-mj-mock-users-project:pl-mj-mock-users-api-test-environment:1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796728853447,
+      "lastValidated": 1796728890560
     },
     {
       "id": "fc73dfec-c789-409b-8d75-765e44b09e6a",
