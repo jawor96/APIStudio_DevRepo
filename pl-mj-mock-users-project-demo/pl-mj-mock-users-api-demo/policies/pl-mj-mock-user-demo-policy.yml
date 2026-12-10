@@ -1,0 +1,19 @@
+kind: FreeFlowPolicySequence
+apiVersion: api.ibm.com/v1
+metadata:
+  name: pl-mj-mock-user-demo-policy
+  namespace: pl-mj-mock-users-project-demo
+  version: '1.0'
+  tags: []
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  main:
+    - $ref: pl-mj-mock-users-project-demo:ExtractIdentity-x16M6:1.0
+    - $ref: pl-mj-mock-users-project-demo:Authenticate-QYDaa:1.0
+    - $ref: pl-mj-mock-users-project-demo:Authorize-6Ey3j:1.0
+    - $ref: pl-mj-mock-users-project-demo:RateLimit-Kvl10:1.0
+    - $ref: pl-mj-mock-users-project-demo:invoke-pl-mj-mock-user-demo-policy:1.0
+  monitoring:
+    $ref: pl-mj-mock-users-project-demo:telemetry-pl-mj-mock-user-demo-policy:1.0

@@ -1,0 +1,13 @@
+kind: API
+apiVersion: api.ibm.com/v1
+metadata:
+  name: pl-mj-mock-users-api-demo
+  version: 1.0.0
+  namespace: pl-mj-mock-users-project-demo
+  tags: []
+  type: REST
+spec:
+  api-spec:
+    $path: ./pl-mj-mock-users-api-demo-spec.yml
+  policy-sequence:
+    - $ref: pl-mj-mock-users-project-demo:pl-mj-mock-user-demo-policy:1.0

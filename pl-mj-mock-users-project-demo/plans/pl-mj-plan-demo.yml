@@ -1,0 +1,13 @@
+kind: Plan
+apiVersion: api.ibm.com/v1
+metadata:
+  name: pl-mj-plan-demo
+  namespace: pl-mj-mock-users-project-demo
+  version: '1.0'
+  tags: []
+  description: ''
+spec:
+  qos:
+    withQuota:
+      plan-limit:
+        - $ref: pl-mj-mock-users-project-demo:Quota-silver-plan:1.0
